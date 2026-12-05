@@ -1,4 +1,5 @@
-# Modul 13 - Authentication Login dan Logout di Laravel 13
+
+# Modul 14 - Factory dan File Storage di Laravel 13
 
 Project Praktikum Pengembangan Aplikasi Web.
 
@@ -8,14 +9,20 @@ Project Praktikum Pengembangan Aplikasi Web.
 
 ## Project Features
 
-- User Seeder
-- Authentication Login
-- Authentication Logout
-- Middleware Auth dan Guest
-- Remember Me
-- Login Throttle
-- User Profile
-- Employee Management
+- Position Factory
+- Employee Factory
+- Database Seeder
+- Generate Data Dummy menggunakan Faker
+- Local Storage dan Public Storage
+- Storage Symbolic Link
+- Upload File
+- Download File
+- Menampilkan Informasi File
+- Menghapus File
+- Upload CV Employee dalam Format PDF
+- Download CV Employee
+- Mengganti CV Employee
+- Menghapus CV saat Employee Dihapus
 
 ## How to Run
 
